@@ -4,7 +4,7 @@
 
 A dive on an invented tropical reef, made with [Daedala](https://github.com/metavert-io/daedala) and shown live in three.js WebGPU. Limestone islands are cut under at the waterline by the tide, with jungle spilling down their sides, over a turquoise lagoon; below are a reef of spurs and grooves in sunlight, a wall dropping into blue, and a corner where the current runs. Daedala grows the reef and its life beforehand; the water, the light, the current and the animals are simulated live in the page.
 
-<!-- DEMO_REEL -->
+https://github.com/user-attachments/assets/48fb56f4-c0d0-49bf-a254-091b74841f29
 
 **Take the dive** is a directed tour of about two and a half minutes, with captions: from dawn above the islands, through the surface, to a hold 45 cm from an anemone and its clownfish, down a groove, under an arch, along the wall to the corner and up into the golden hour. **Swim on your own** starts by the anemones, and the free camera flies anywhere, above or below the water. Time of day runs from dawn to night, when a torch comes on, and sliders set the current and the visibility.
 
