@@ -1,0 +1,58 @@
+{
+  "name": "rock-island-reef",
+  "title": "Rock Island Reef",
+  "description": "A dive on an invented tropical reef: limestone rock islands, a turquoise lagoon, a reef flat in sunlight, a wall into blue and a corner where the current runs. Made with Daedala, live in three.js WebGPU.",
+  "thumbnail": {
+    "src": "thumbnail.jpg",
+    "alt": "Two clownfish over the pale green tentacles of an anemone, with corals and rock behind them."
+  },
+  "cli": "node --import ./tools/register.mjs tools/daedala-cli.mjs",
+  "scenes": [
+    "scenes/*.ts"
+  ],
+  "bakes": [
+    {
+      "name": "bake",
+      "run": "node --import ./tools/register.mjs bake.mjs",
+      "outputs": [
+        "web/public/data/*.bin",
+        "web/public/data/manifest.json"
+      ],
+      "scenes": [
+        "scenes/reef.ts",
+        "scenes/life.ts",
+        "scenes/jungle.ts"
+      ],
+      "doc": "The reef, its life and the island's jungle: the page's packs and manifest."
+    },
+    {
+      "name": "tour",
+      "run": "node --import ./tools/register.mjs tools/tourpath.mjs",
+      "outputs": [
+        "web/public/data/tour.json"
+      ],
+      "doc": "The dive's camera path (Daedala's path module, not a graph), kept clear of the rock and of every organism near the dive; after the bake."
+    },
+    {
+      "name": "routes",
+      "run": "node --import ./tools/register.mjs tools/animalroutes.mjs",
+      "outputs": [
+        "web/public/data/routes.json"
+      ],
+      "doc": "The big animals' routes, cleared for their whole bodies against the rock and the bottom as drawn; after the bake."
+    }
+  ],
+  "outputs": [
+    "web/public/data/**"
+  ],
+  "params": "daedala.params.json",
+  "page": {
+    "dev": "http://127.0.0.1:5173/",
+    "preview": "http://127.0.0.1:4173/",
+    "run": "npm run dev",
+    "build": "npx vite build web",
+    "dist": "web/dist",
+    "shot": "node tools/shot.mjs <url> <out.png>"
+  },
+  "daedala": ">=0.1.0"
+}
